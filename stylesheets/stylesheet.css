@@ -879,3 +879,22 @@ footer a:hover {
 /* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
 @media only screen and (max-width: 479px) { }
 
+/* Deprecation notice */
+.notice {
+  margin-bottom: 30px;
+  padding: 20px 25px 5px;
+  background: #fff8e1;
+  border: 1px solid #e0b84c;
+  border-left-width: 6px;
+}
+
+#main-content .notice h3 {
+  margin: 0 0 10px;
+  padding: 0;
+  text-indent: 0;
+  background: none;
+}
+
+#main-content .notice h3:before {
+  content: none;
+}
